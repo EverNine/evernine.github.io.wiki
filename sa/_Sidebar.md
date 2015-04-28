@@ -18,7 +18,7 @@
 # [Tactics for Modifiability](sa_tatics_for_modifiability)
 ### [Reduce the Size of a Module](sa_tatics_for_modifiability#reduce-the-size-of-a-module)
 + [Split Module](sa_tatics_for_modifiability#split-module)
-##Increase Cohesion
+### [Increase Cohesion](sa_tatics_for_modifiability#increase-cohesion)
 + [Increase Semantic Coherence](sa_tatics_for_modifiability#increase-semantic-coherence)
 ### [Reduce Coupling](sa_tatics_for_modifiability#reduce-coupling)
 + [Encapsulate](sa_tatics_for_modifiability#Encapsulate)
