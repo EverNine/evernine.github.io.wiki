@@ -1,34 +1,3 @@
-#Tactics for Performance
-• Control Resource Demand
-   • Mange Sampling Rate
-   • Limit Event Response
-   • Prioritize Event
-   • Reduce Overhead
-   • Bound Execution Times
-   • Increase Resource Efficiency
-
-• Manage Resources
-   • Increase Resources
-   • Introduce Concurrency
-   • Maintain Multiple Copies of Computations
-   • Maintain Multiple Copies of Data
-   • Bound Queue Sizes
-   • Schedule Resources
-
-#Tactics for Modifiability
-• Reduce the Size of a Module
-   • Split Module
-   • Coherence
-
-• Reduce Coupling
-   • Encapsulate
-   • Intermediary
-   • Restrict Dependencies
-   • Refactor
-   • Abstract Common Services
-
-• Defer Binding
-
 #Tactics for Interoperability
 • Locate: Discover Service
 • Manage Interfaces
