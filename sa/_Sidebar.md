@@ -37,3 +37,17 @@
 ### [Manage Interfaces](sa_tatics_for_interoperability#manage-interfaces)
 + [Orchestrate](sa_tatics_for_interoperability#orchestrate)
 + [Tailor Interface](sa_tatics_for_interoperability#tailor-interface)
+
+
+# [Tactics for Testability](sa_tatics_for_testability#tactics-for-testability)
+### [Control and Observe System State](sa_tatics_for_testability#control-and-observe-system-state)
++ [Specialized Interfaces](sa_tatics_for_testability#specialized-interfaces)
++ [Record/Playback](sa_tatics_for_testability#record/playback)
++ [Localize State Storage](sa_tatics_for_testability#localize-state-storage)
++ [Abstract Data Sources](sa_tatics_for_testability#abstract-data-sources)
++ [Sandbox](sa_tatics_for_testability#sandbox)
++ [Executable Assertions](sa_tatics_for_testability#executable-assertions)
+
+### [Limit Complexity](sa_tatics_for_testability#limit-complexity)
++ [Limit Structural Complexity](sa_tatics_for_testability#limit-structural-complexity)
++ [Limit Non-determinism](sa_tatics_for_testability#limit-non-determinism)

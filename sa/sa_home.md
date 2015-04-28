@@ -1,9 +1,3 @@
-#Tactics for Interoperability
-• Locate: Discover Service
-• Manage Interfaces
-   • Orchestrate
-   • Tailor interface
-
 #Tactics for Availability
 • Fault Detection
    • Ping/Echo
