@@ -23,8 +23,8 @@
 
 ### Reduce Overhead
 + Reduce computational overhead
-    + *Use of intermediaries* increases resource consumption in processing events: the classic modifiability/performance trade-off
-    + *Separation of concerns* increase the processing overhead in that an event is serviced by a chain of components instead of a single component: modifiability/performance trade-off
+    + ***Use of intermediaries*** increases resource consumption in processing events: the classic modifiability/performance trade-off
+    + ***Separation of concerns*** increase the processing overhead in that an event is serviced by a chain of components instead of a single component: modifiability/performance trade-off
 + Reduce communication overhead
     + Co-locate resources: hosting cooperating components on the same processor to avoid the time delay of network communication
 

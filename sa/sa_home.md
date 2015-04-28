@@ -57,16 +57,3 @@
 • Recover from Attacks
    • Restoring data and service
    • Attacker identification
-
-#Tactics for Testability
-• Control and Observe System State 
-   • Specialized Interfaces
-   • Record/Playback
-   • Localize State Storage
-   • Abstract Data Sources
-   • Sandbox
-   • Executable Assertions
-
-• Limit Complexity
-   • Limit Structural Complexity  
-   • Limit Non-determinism
