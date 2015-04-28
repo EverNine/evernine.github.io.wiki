@@ -1,59 +1,113 @@
-#Tactics for Availability
-• Fault Detection
-   • Ping/Echo
-   • Monitor, Watchdog and Heartbeat
-   • Time Stamp
-   • Sanity Checking & Condition Monitoring
-   • Voting
-   • Exception Detection
-   • Self-test
+# [Tactics for Performance](sa_tatics_for_performance)
+### [Control Resource Demand](sa_tatics_for_performance#control-resource-demand)
++ [Mange Sampling Rate](sa_tatics_for_performance#mange-sampling-rate) 
++ [Limit Event Response](sa_tatics_for_performance#limit-event-response)
++ [Prioritize Event](sa_tatics_for_performance#prioritize-event)
++ [Reduce Overhead](sa_tatics_for_performance#reduce-overhead)
++ [Bound Execution Times](sa_tatics_for_performance#bound-execution-times)
++ [Increase Resource Efficiency](sa_tatics_for_performance#increase-resource-efficiency)
 
-• Recover from Faults
-   • Recovery Preparation and Repair
-      • Active Redundancy
-      • Passive Redundancy
-      • Spare 
-      • Exception Handling
-      • Rollback
-      • Retry
-      • Ignore Faulty Behavior
-      • Degradation
-      • Reconfiguration
-   • Recovery Reintroduction
-      • Shadow
-      • State Resynchronization
-      • Escalating Restart
-      • Non-stop Forwarding
+### [Manage Resources](sa_tatics_for_performance#manage-resources)
++ [Increase Resources](sa_tatics_for_performance#increase-resources)
++ [Introduce Concurrency](sa_tatics_for_performance#introduce-concurrency)
++ [Maintain Multiple Copies of Computations](sa_tatics_for_performance#maintain-multiple-copies-of-computations)
++ [Maintain Multiple Copies of Data](sa_tatics_for_performance#maintain-multiple-copies-of-data)
++ [Bound Queue Sizes](sa_tatics_for_performance#bound-queue-sizes)
++ [Schedule Resources](sa_tatics_for_performance#schedule-resources)
 
-• Prevention
-   • Removal from Service
-   • Transactions
-   • Two-phase Commit
-   • Predictive Model
-   • Exception Prevention
-   • Increase Competence Set
+# [Tactics for Modifiability](sa_tatics_for_modifiability)
+### [Reduce the Size of a Module](sa_tatics_for_modifiability#reduce-the-size-of-a-module)
++ [Split Module](sa_tatics_for_modifiability#split-module)
 
-#Tactics for Security
-• Detect Attacks
-   • Detect Intrusion
-   • Detect Service Denial
-   • Verify Message Integrity
-   • Detect Message Delay
+### [Increase Cohesion](sa_tatics_for_modifiability#increase-cohesion)
++ [Increase Semantic Coherence](sa_tatics_for_modifiability#increase-semantic-coherence)
 
-• Resist Attacks
-   • Identify Actors
-   • Authenticate & Authorize Actors
-   • Limit Access
-   • Limit Exposure
-   • Encrypt Data
-   • Separate Entities
-   • Change Default Settings
+### [Reduce Coupling](sa_tatics_for_modifiability#reduce-coupling)
++ [Encapsulate](sa_tatics_for_modifiability#Encapsulate)
++ [Intermediary](sa_tatics_for_modifiability#Intermediary)
++ [Restrict Dependencies](sa_tatics_for_modifiability#restrict-dependencies)
++ [Refactor](sa_tatics_for_modifiability#Refactor)
++ [Abstract Common Services](sa_tatics_for_modifiability#abstract-common-services)
 
-• React to Attacks
-   • Revoke Access
-   • Lock Computer
-   • Inform Actors
+### [Defer Binding](sa_tatics_for_modifiability#defer-binding)
 
-• Recover from Attacks
-   • Restoring data and service
-   • Attacker identification
+# [Tactics for Interoperability](sa_tatics_for_interoperability#sa_tatics_for_interoperability)
+### [Locate: Discover Service](sa_tatics_for_interoperability#locate-discover-service)
+
+### [Manage Interfaces](sa_tatics_for_interoperability#manage-interfaces)
++ [Orchestrate](sa_tatics_for_interoperability#orchestrate)
++ [Tailor Interface](sa_tatics_for_interoperability#tailor-interface)
+
+
+# [Tactics for Testability](sa_tatics_for_testability#tactics-for-testability)
+### [Control and Observe System State](sa_tatics_for_testability#control-and-observe-system-state)
++ [Specialized Interfaces](sa_tatics_for_testability#specialized-interfaces)
++ [Record/Playback](sa_tatics_for_testability#record/playback)
++ [Localize State Storage](sa_tatics_for_testability#localize-state-storage)
++ [Abstract Data Sources](sa_tatics_for_testability#abstract-data-sources)
++ [Sandbox](sa_tatics_for_testability#sandbox)
++ [Executable Assertions](sa_tatics_for_testability#executable-assertions)
+
+### [Limit Complexity](sa_tatics_for_testability#limit-complexity)
++ [Limit Structural Complexity](sa_tatics_for_testability#limit-structural-complexity)
++ [Limit Non-determinism](sa_tatics_for_testability#limit-non-determinism)
+
+# [Tactics for Availability](sa_tatics_for_availability#tactics-for-availability)
+### Fault Detection
+   + [Ping/Echo](sa_tatics_for_availability#pingecho)
+   + [Monitor, Watchdog and Heartbeat](sa_tatics_for_availability#monitor-watchdog-and-heartbeat)
+   + [Time Stamp](sa_tatics_for_availability#time-stamp)
+   + [Sanity Checking & Condition Monitoring](sa_tatics_for_availability#sanity-checking--condition-monitoring)
+   + [Voting](sa_tatics_for_availability#voting)
+   + [Exception Detection](sa_tatics_for_availability#exception-detection)
+   + [Self-test](sa_tatics_for_availability#self-test)
+
+### [Recover from Faults](sa_tatics_for_availability#recover-from-faults)
+   + [Recovery Preparation and Repair](sa_tatics_for_availability#recovery-preparation-and-repair)
+      + [Active Redundancy](sa_tatics_for_availability#active-redundancy)
+      + [Passive Redundancy](sa_tatics_for_availability#passive-redundancy)
+      + [Spare ](sa_tatics_for_availability#spare )
+      + [Exception Handling](sa_tatics_for_availability#exception-handling)
+      + [Rollback](sa_tatics_for_availability#rollback)
+      + [Retry](sa_tatics_for_availability#retry)
+      + [Ignore Faulty Behavior](sa_tatics_for_availability#ignore-faulty-behavior)
+      + [Degradation](sa_tatics_for_availability#degradation)
+      + [Reconfiguration](sa_tatics_for_availability#reconfiguration)
+   + [Recovery Reintroduction](sa_tatics_for_availability#recovery-reintroduction)
+      + [Shadow](sa_tatics_for_availability#shadow)
+      + [State Resynchronization](sa_tatics_for_availability#state-resynchronization)
+      + [Escalating Restart](sa_tatics_for_availability#escalating-restart)
+      + [Non-stop Forwarding](sa_tatics_for_availability#non-stop-forwarding)
+
+### [Prevention](sa_tatics_for_availability#prevention)
+   + [Removal from Service](sa_tatics_for_availability#removal-from-service)
+   + [Transactions](sa_tatics_for_availability#transactions)
+   + [Two-phase Commit](sa_tatics_for_availability#two-phase-commit)
+   + [Predictive Model](sa_tatics_for_availability#predictive-model)
+   + [Exception Prevention](sa_tatics_for_availability#exception-prevention)
+   + [Increase Competence Set](sa_tatics_for_availability#increase-competence-set)
+
+# [Tactics for Security](sa_tatics_for_security#tactics-for-security)
+### [Detect Attacks](sa_tatics_for_security#detect-attacks)
+   + [Detect Intrusion](sa_tatics_for_security#detect-intrusion)
+   + [Detect Service Denial](sa_tatics_for_security#detect-service-denial)
+   + [Verify Message Integrity](sa_tatics_for_security#verify-message-integrity)
+   + [Detect Message Delay](sa_tatics_for_security#detect-message-delay)
+
+### [Resist Attacks](sa_tatics_for_security#resist-attacks)
+   + [Identify Actors](sa_tatics_for_security#identify-actors)
+   + [Authenticate & Authorize Actors](sa_tatics_for_security#authenticate-&-authorize-actors)
+   + [Limit Access](sa_tatics_for_security#limit-access)
+   + [Limit Exposure](sa_tatics_for_security#limit-exposure)
+   + [Encrypt Data](sa_tatics_for_security#encrypt-data)
+   + [Separate Entities](sa_tatics_for_security#separate-entities)
+   + [Change Default Settings](sa_tatics_for_security#change-default-settings)
+
+### [React to Attacks](sa_tatics_for_security#react-to-attacks)
+   + [Revoke Access](sa_tatics_for_security#revoke-access)
+   + [Lock Computer](sa_tatics_for_security#lock-computer)
+   + [Inform Actors](sa_tatics_for_security#inform-actors)
+
+### [Recover from Attacks](sa_tatics_for_security#recover-from-attacks)
+   + [Restoring data and service](sa_tatics_for_security#restoring-data-and-service)
+   + [Attacker identification](sa_tatics_for_security#attacker-identification)

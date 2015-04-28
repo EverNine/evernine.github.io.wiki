@@ -54,10 +54,10 @@
 
 # [Tactics for Availability](sa_tatics_for_availability#tactics-for-availability)
 ### Fault Detection
-   + [Ping/Echo](sa_tatics_for_availability#ping/echo)
-   + [Monitor, Watchdog and Heartbeat](sa_tatics_for_availability#monitor,-watchdog-and-heartbeat)
+   + [Ping/Echo](sa_tatics_for_availability#pingecho)
+   + [Monitor, Watchdog and Heartbeat](sa_tatics_for_availability#monitor-watchdog-and-heartbeat)
    + [Time Stamp](sa_tatics_for_availability#time-stamp)
-   + [Sanity Checking & Condition Monitoring](sa_tatics_for_availability#sanity-checking-&-condition-monitoring)
+   + [Sanity Checking & Condition Monitoring](sa_tatics_for_availability#sanity-checking--condition-monitoring)
    + [Voting](sa_tatics_for_availability#voting)
    + [Exception Detection](sa_tatics_for_availability#exception-detection)
    + [Self-test](sa_tatics_for_availability#self-test)
