@@ -1,5 +1,5 @@
 # [Tactics for Performance](sa_tatics_for_performance)
-## [Control Resource Demand](sa_tatics_for_performance#control-resource-demand)
+### [Control Resource Demand](sa_tatics_for_performance#control-resource-demand)
 + [Mange Sampling Rate](sa_tatics_for_performance#mange-sampling-rate) 
 + [Limit Event Response](sa_tatics_for_performance#limit-event-response)
 + [Prioritize Event](sa_tatics_for_performance#prioritize-event)
@@ -7,7 +7,7 @@
 + [Bound Execution Times](sa_tatics_for_performance#bound-execution-times)
 + [Increase Resource Efficiency](sa_tatics_for_performance#increase-resource-efficiency)
 
-## [Manage Resources](sa_tatics_for_performance#manage-resources)
+### [Manage Resources](sa_tatics_for_performance#manage-resources)
 + [Increase Resources](sa_tatics_for_performance#increase-resources)
 + [Introduce Concurrency](sa_tatics_for_performance#introduce-concurrency)
 + [Maintain Multiple Copies of Computations](sa_tatics_for_performance#maintain-multiple-copies-of-computations)
