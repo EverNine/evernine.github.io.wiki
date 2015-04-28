@@ -32,7 +32,7 @@
 ### [Defer Binding](sa_tatics_for_modifiability#defer-binding)
 
 # [Tactics for Interoperability](sa_tatics_for_interoperability#sa_tatics_for_interoperability)
-### [Locate: Discover Service](sa_tatics_for_interoperability#locate:-discover-service)
+### [Locate: Discover Service](sa_tatics_for_interoperability#locate-discover-service)
 
 ### [Manage Interfaces](sa_tatics_for_interoperability#manage-interfaces)
 + [Orchestrate](sa_tatics_for_interoperability#Orchestrate)
