@@ -7,7 +7,7 @@
 + [Bound Execution Times](sa_tatics_for_performance#bound-execution-times)
 + [Increase Resource Efficiency](sa_tatics_for_performance#increase-resource-efficiency)
 
-### [Manage Resources](sa_tatics_for_performance#manage-resources)
+## [Manage Resources](sa_tatics_for_performance#manage-resources)
 + [Increase Resources](sa_tatics_for_performance#increase-resources)
 + [Introduce Concurrency](sa_tatics_for_performance#introduce-concurrency)
 + [Maintain Multiple Copies of Computations](sa_tatics_for_performance#maintain-multiple-copies-of-computations)
