@@ -15,7 +15,7 @@
 + [Bound Queue Sizes](sa_tatics_for_performance#bound-queue-sizes)
 + [Schedule Resources](sa_tatics_for_performance#schedule-resources)
 
-# [Tactics for Modifiability](sa_tatics_for_modifiabilitity
+# [Tactics for Modifiability](sa_tatics_for_modifiabilitity)
 ### [Reduce the Size of a Module](sa_tatics_for_modifiabilitity#reduce the size-of-a-module)
 + [Split Module](sa_tatics_for_modifiabilitity#split-module)
 ##Increase Cohesion
