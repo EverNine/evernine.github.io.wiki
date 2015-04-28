@@ -1,1 +1,2 @@
-# [Software Architecture](SA/home)
+# [Software Architecture](sa/home)
+# [Software Architecture](/sa/home)
