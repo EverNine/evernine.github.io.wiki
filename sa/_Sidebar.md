@@ -35,5 +35,5 @@
 ### [Locate: Discover Service](sa_tatics_for_interoperability#locate-discover-service)
 
 ### [Manage Interfaces](sa_tatics_for_interoperability#manage-interfaces)
-+ [Orchestrate](sa_tatics_for_interoperability#Orchestrate)
++ [Orchestrate](sa_tatics_for_interoperability#orchestrate)
 + [Tailor Interface](sa_tatics_for_interoperability#tailor-interface)
