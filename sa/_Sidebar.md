@@ -14,3 +14,16 @@
 + [Maintain Multiple Copies of Data](sa_tatics_for_performance#maintain-multiple-copies-of-data)
 + [Bound Queue Sizes](sa_tatics_for_performance#bound-queue-sizes)
 + [Schedule Resources](sa_tatics_for_performance#schedule-resources)
+
+# [Tactics for Modifiability](sa_tatics_for_modifiabilitity
+### [Reduce the Size of a Module](sa_tatics_for_modifiabilitity#reduce the size-of-a-module)
++ [Split Module](sa_tatics_for_modifiabilitity#split-module)
+##Increase Cohesion
++ [Increase Semantic Coherence](sa_tatics_for_modifiabilitity#increase-semantic-coherence)
+### [Reduce Coupling](sa_tatics_for_modifiabilitity#reduce-coupling)
++ [Encapsulate](sa_tatics_for_modifiabilitity#Encapsulate)
++ [Intermediary](sa_tatics_for_modifiabilitity#Intermediary)
++ [Restrict Dependencies](sa_tatics_for_modifiabilitity#restrict-dependencies)
++ [Refactor](sa_tatics_for_modifiabilitity#Refactor)
++ [Abstract Common Services](sa_tatics_for_modifiabilitity#abstract-common-services)
+### [Defer Binding](sa_tatics_for_modifiabilitity#defer-binding)
