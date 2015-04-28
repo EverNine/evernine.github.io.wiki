@@ -53,7 +53,7 @@
 + [Limit Non-determinism](sa_tatics_for_testability#limit-non-determinism)
 
 # [Tactics for Availability](sa_tatics_for_availability#tactics-for-availability)
-### Fault Detection
+### [Fault Detection](sa_tatics_for_availability#fault-detection)
    + [Ping/Echo](sa_tatics_for_availability#pingecho)
    + [Monitor, Watchdog and Heartbeat](sa_tatics_for_availability#monitor-watchdog-and-heartbeat)
    + [Time Stamp](sa_tatics_for_availability#time-stamp)
