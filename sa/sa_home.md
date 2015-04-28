@@ -1,5 +1,3 @@
-sa_assignment3
-
 #Tactics for Performance
 • Control Resource Demand
    • Mange Sampling Rate
