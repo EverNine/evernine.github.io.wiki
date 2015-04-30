@@ -25,4 +25,4 @@
 ### 6. Reinforcement learning
 ### 7. Error function
 + SSE (the sum-of-squares error)
-![](http://evernine.github.io/img/wiki/ai/sse.png =100)
+<img src="http://evernine.github.io/img/wiki/ai/sse.png" width=200px/>
