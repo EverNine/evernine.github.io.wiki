@@ -10,3 +10,19 @@
 
 ### 3. Strong AI and Weak AI
 + Phibsophers use the term **weak AI** for the hypothesis that machines could possibly behave intelligently, and **strong AI** for the hypothese that such machines would count as having actual minds.
+
+### 4. Supervised learning approach (predictive approach)
++ Regression, classification (SVM)
++ Traing phase (learning phase), prediction phase
++ Traing set (with target vector), test set
++ Binary classification, multiclass classification
+
+### 5. Unsupervised learning approch (descriptive approach)
++ Knowledge discovery
++ Clustering, density estimation, dimensionality reduction (manifold learning)
++ Traing set (without target vector), test set
+
+### 6. Reinforcement learning
+### 7. Error function
++ SSE (the sum-of-squares error)
+![](sse.png)
