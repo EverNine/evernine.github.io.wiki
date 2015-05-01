@@ -69,3 +69,13 @@
     + <font color="blue">Maximizing the likelihood is equivalent to minimizing the error (e.g. SSE)</font>
     + <font color="red">iid (independentand identically distributed)</font>
 + Maximum posterior - MAP
+
+### 13. Decision regions, decision boundaries (decision surface)
+### 14. Linearly separable
++ Minimize the average loss:
+    + ![](http://evernine.github.io/img/wiki/ai/lkj.png), fork=j, other 1.
+
+　　　　![](http://evernine.github.io/img/wiki/ai/lf.png)
+
+### 15. Reject option
++ Threshold θ
