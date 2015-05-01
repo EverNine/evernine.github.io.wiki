@@ -112,14 +112,14 @@
 ### 26. Linear models
 + Linear model
 
-　　　　![](http://evernine.github.io/wiki/ai/lm.png)
+　　　　![](http://evernine.github.io/img/wiki/ai/lm.png)
 
 + Linear basis function model
 
-　　　　![](http://evernine.github.io/wiki/ai/lfm.png)
+　　　　![](http://evernine.github.io/img/wiki/ai/lfm.png)
 
 + Generalized linear model
-    + ![](http://evernine.github.io/wiki/ai/glm.png)
+    + ![](http://evernine.github.io/img/wiki/ai/glm.png)
     + Activation function and link function
     + logistic sigmoid function and logit function
 
@@ -127,10 +127,10 @@
 + maximize the separation between the projected class means as well as the inverse of the total with in-class variance.
 + Generalized Rayleigh quotient. Between-class covariance matrix and with-in class covariance matrix
 
-　　　　![](http://evernine.github.io/wiki/ai/fc.png)
+　　　　![](http://evernine.github.io/img/wiki/ai/fc.png)
 
 ### 28. The perception criterion
-　　　　![](http://evernine.github.io/wiki/ai/pc.png)
+　　　　![](http://evernine.github.io/img/wiki/ai/pc.png)
 
 ### 29. The probit regression
 + Use CDF of N(x|0,1) to construt an activation function (Inverse probit function)
@@ -139,10 +139,10 @@
 + Find a Gaussian approximation q(z) which is created on a mode of the distribution p(z)
 
 ### 31. Kernal function
-　　　　![](http://evernine.github.io/wiki/ai/kf.png)
+　　　　![](http://evernine.github.io/img/wiki/ai/kf.png)
 + symmetric function
 + How to construct kernel functions?
 + Kernel trick
 + The simplest kernal function:
 
-　　　　![](http://evernine.github.io/wiki/ai/skf.png)
+　　　　![](http://evernine.github.io/img/wiki/ai/skf.png)
