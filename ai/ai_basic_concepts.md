@@ -25,12 +25,15 @@
 ### 6. Reinforcement learning
 ### 7. Error function
 + SSE (the sum-of-squares error)
+
 ![](http://evernine.github.io/img/wiki/ai/sse.png)
 
 + RMS (the root-mean-sqare error)
+
 ![](http://evernine.github.io/img/wiki/ai/rms.png)
 
 ### 8. Over-fitting phenomenon
+
 ![](http://evernine.github.io/img/wiki/ai/ofp.png)
 
 + How to control?
@@ -40,4 +43,12 @@
 ### 9. Model comparison (model selection)
 + validation set, Cross-validation (CV)
     + The technique of *S*-fold cross-validation, illustrated here for the case of *S* = 4, involves takeing the avaliable data and partitioning it into *S* groups (in the simpliest case these are of equal size). Then *S* - 1 of the groups are used to train a set of models that are then evaluated on the remaining gourp. This procedure is then repeated for all *S* possible choices for the held-out group indicated here by the red blocks, and the performance scores from the *S* runs are then averaged.
+
 ![](http://evernine.github.io/img/wiki/ai/cv.png)
+
+### 10. The curse of dimensionality
++ Divide the input space into regular cells
+
+![](http://evernine.github.io/img/wiki/ai/cod1.png)
+![](http://evernine.github.io/img/wiki/ai/cod2.png)
+![](http://evernine.github.io/img/wiki/ai/cod3.png)
