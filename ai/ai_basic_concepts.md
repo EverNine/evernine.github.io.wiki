@@ -119,9 +119,7 @@
 　　　　![](http://evernine.github.io/wiki/ai/lfm.png)
 
 + Generalized linear model
-
-　　　　![](http://evernine.github.io/wiki/ai/glm.png)
-
+    + ![](http://evernine.github.io/wiki/ai/glm.png)
     + Activation function and link function
     + logistic sigmoid function and logit function
 
@@ -146,4 +144,5 @@
 + How to construct kernel functions?
 + Kernel trick
 + The simplest kernal function:
+
 　　　　![](http://evernine.github.io/wiki/ai/skf.png)
