@@ -60,7 +60,7 @@
 
 + Probabilities provide a quantification of uncertainty and make rational coherent inference.
 
-        ![](http://evernine.github.io/img/wiki/ai/bay)
+        ![](http://evernine.github.io/img/wiki/ai/bay.png)
 
 ### 12. Likelihood function
 + It expresses how probable the observed data set is for different settings of the parameter vector w.
