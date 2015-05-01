@@ -44,7 +44,7 @@
 + validation set, Cross-validation (CV)
     + The technique of *S*-fold cross-validation, illustrated here for the case of *S* = 4, involves takeing the avaliable data and partitioning it into *S* groups (in the simpliest case these are of equal size). Then *S* - 1 of the groups are used to train a set of models that are then evaluated on the remaining gourp. This procedure is then repeated for all *S* possible choices for the held-out group indicated here by the red blocks, and the performance scores from the *S* runs are then averaged.
 
-    ![](http://evernine.github.io/img/wiki/ai/cv.png)
+        ![](http://evernine.github.io/img/wiki/ai/cv.png)
 
 ### 10. The curse of dimensionality
 + Divide the input space into regular cells
@@ -52,3 +52,20 @@
 ![](http://evernine.github.io/img/wiki/ai/cod1.png)
 ![](http://evernine.github.io/img/wiki/ai/cod2.png)
 ![](http://evernine.github.io/img/wiki/ai/cod3.png)
+
+### 11. Frequentist vs. Bayesian statistics
++ View probabilities in terms of the frequencies of random, repeatable events.
+
+        ![](http://evernine.github.io/img/wiki/ai/fre.png)
+
++ Probabilities provide a quantification of uncertainty and make rational coherent inference.
+
+        ![](http://evernine.github.io/img/wiki/ai/bay)
+
+### 12. Likelihood function
++ It expresses how probable the observed data set is for different settings of the parameter vector w.
++ The likelihood is not a probability distribution over w, and its integral with respect to w does not (necessayily) equal one.
++ Maximum Likelihood - ML (widely used frequentist estimator)
+    + <font color="blue">Maximizing the likelihood is equivalent to minimizing the error (e.g. SSE)</font>
+    + <font color="red">iid (independentand identically distributed)</font>
++ Maximum posterior - MAP
