@@ -15,3 +15,13 @@
 + Bayes' theorem
 
 　　　　![](http://evernine.github.io/img/wiki/ai/bt.png)
+
+### Multivariate Gaussian Distribution
++ Definition:
+
+　　　　![](http://evernine.github.io/img/wiki/ai/mgd.png)
+
++ *The matrix Σ can be taken to be symmetric, without loss of generality,  Σ-1 is symmetric.*
++ The eigen vector equation for the covariance matrix:
+
+　　　　![](http://evernine.github.io/img/wiki/ai/ev.png)
