@@ -72,10 +72,25 @@
 
 ### 13. Decision regions, decision boundaries (decision surface)
 ### 14. Linearly separable
+### 15. Loss function (cost function, -utility function), loss matrix
 + Minimize the average loss:
     + ![](http://evernine.github.io/img/wiki/ai/lkj.png), fork=j, other 1.
 
 　　　　![](http://evernine.github.io/img/wiki/ai/lf.png)
 
-### 15. Reject option
+### 16. Reject option
 + Threshold θ
++ θ=1: reject all
++ For K clasees, θ < 1/K: no examples rejected
+
+　　　　![](http://evernine.github.io/img/wiki/ai/ro.png)
+
+### 17. Discriminant function
+### 18. Generative models and discriminative models
+### 19. Relative entropy (Kullback-Leibler divergence or KL divergence)
+
+　　　　![](http://evernine.github.io/img/wiki/ai/kl.png)
+
+### 20. Conjugacy and Conjugate priors
++ Posteriord distribution has the same functional form as the prior.
++ **The mean of a Gaussian ↔ another Gaussian***
