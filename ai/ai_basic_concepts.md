@@ -93,4 +93,57 @@
 
 ### 20. Conjugacy and Conjugate priors
 + Posteriord distribution has the same functional form as the prior.
-+ **The mean of a Gaussian ↔ another Gaussian***
++ **The mean of a Gaussian ↔ another Gaussian**
++ Beta distribution ↔ Binomial distribution
++ Dirichlet distribution ↔ multinomial distribution
+
+### 21. Exponential family of distribution
+### 22. Mahalanobis distance
+　　　　![](http://evernine.github.io/img/wiki/ai/md.png)
+
+### 23. Covariance matrix and precision matrix
++ The inverse of the covariance matrix
+
+### 24. Parametric and non-param etric models
++ Probability distributions have specific functional forms governed by a small number of parameters.
++ There is few assumptions about the form of the distribution.
+
+### 25. Jacobian matrix
+### 26. Linear models
++ Linear model
+
+　　　　![](http://evernine.github.io/wiki/ai/lm.png)
+
++ Linear basis function model
+
+　　　　![](http://evernine.github.io/wiki/ai/lfm.png)
+
++ Generalized linear model
+
+　　　　![](http://evernine.github.io/wiki/ai/glm.png)
+
+    + Activation function and link function
+    + logistic sigmoid function and logit function
+
+### 27. The Fisher's criterion
++ maximize the separation between the projected class means as well as the inverse of the total with in-class variance.
++ Generalized Rayleigh quotient. Between-class covariance matrix and with-in class covariance matrix
+
+　　　　![](http://evernine.github.io/wiki/ai/fc.png)
+
+### 28. The perception criterion
+　　　　![](http://evernine.github.io/wiki/ai/pc.png)
+
+### 29. The probit regression
++ Use CDF of N(x|0,1) to construt an activation function (Inverse probit function)
+
+### 30. The Laplace Approximation
++ Find a Gaussian approximation q(z) which is created on a mode of the distribution p(z)
+
+### 31. Kernal function
+　　　　![](http://evernine.github.io/wiki/ai/kf.png)
++ symmetric function
++ How to construct kernel functions?
++ Kernel trick
++ The simplest kernal function:
+　　　　![](http://evernine.github.io/wiki/ai/skf.png)
