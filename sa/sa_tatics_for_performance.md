@@ -2,7 +2,7 @@
 
 ## Control Resource Demand
 
-### Mange Sampling Rate
+### Manage Sampling Rate
 
 + Reduce the resource demand by reducing the data sampling frequency (in signal processing systems)
     + May result in loss of fidelity
