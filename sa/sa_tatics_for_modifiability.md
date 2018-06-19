@@ -1,4 +1,4 @@
-#Tactics for Modifiability
+# Tactics for Modifiability
 
 ## Reduce the Size of a Module
 
@@ -6,7 +6,7 @@
 + If the module being modified includes a great deal of capability, the modification costs will likely be high 
     + Refining the module into several smaller modules should reduce the average cost of future changes
 
-##Increase Cohesion
+## Increase Cohesion
 
 ### Increase Semantic Coherence
 + Semantic coherence: the relationships among responsibilities in a module
